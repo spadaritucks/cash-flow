@@ -1,0 +1,15 @@
+﻿using CashFlow.Communication.Requests;
+using Microsoft.AspNetCore.Mvc;
+
+namespace CashFlow.API.Controllers;
+
+[Route("api/[controller]")]
+[ApiController]
+public class ExpensesController : Controller
+{
+    [HttpPost]
+    public IActionResult Register(RequestRegisterExpenseJson request)
+    {
+        return Created();
+    }
+}
